@@ -50,18 +50,21 @@ dialog[open]{animation:pop .35s cubic-bezier(.2,.8,.2,1)}@keyframes pop{from{opa
  background:linear-gradient(180deg,var(--gold2),var(--gold));box-shadow:0 6px 20px rgba(224,184,79,.35)}
 .gold:hover{filter:brightness(1.08)}
 .ghost{display:inline-block;margin-top:10px;color:var(--gold);text-decoration:none;font-family:Cinzel,Georgia,serif}
+.legacy{font-size:.95rem;color:#d9cdb4;border-left:2px solid var(--gold);padding:2px 0 2px 12px;margin:-.4em 0 1.3em}.legacy span{display:block;font-family:Cinzel,Georgia,serif;font-size:.68rem;letter-spacing:.18em;color:var(--gold);text-transform:uppercase}
+.mission{text-align:center;max-width:560px;margin:22px auto 0;font-size:1.02rem;color:#d9cdb4;line-height:1.6}.mission b{color:var(--gold2);font-weight:normal;font-style:italic}
 .aff{font-size:.78rem;color:var(--muted);margin:.9em 0 0}
 .x{all:unset;cursor:pointer;position:absolute;right:14px;top:10px;color:var(--muted);font-size:1.2rem;padding:6px;z-index:2}
 form[method=dialog]{position:relative}
 .social{text-align:center;margin:36px 0 0;font-family:Cinzel,Georgia,serif;letter-spacing:.08em}
 .social a{color:var(--gold);text-decoration:none;margin:0 10px;display:inline-block;padding:4px 0}
 footer{text-align:center;color:#7d7262;font-size:.8rem;margin-top:34px;line-height:1.6}footer a{color:#9d8f78}
-@media (max-width:560px){.card{flex-direction:column;align-items:center;text-align:center}.card img{width:60%}
+@media (max-width:560px){.card{flex-direction:column;align-items:center;text-align:center}.legacy{text-align:left}.card img{width:60%}
  .book{width:50%}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style></head><body><div class="wrap">
 <header><img src="icon.png" alt="Books Alive"><h1>Books Alive</h1>
-<p class="tag">Classic books wake up and tell you their secrets.</p></header>
+<p class="tag">Classic books wake up and tell you their secrets.</p>
+<p class="mission">The authors are gone. Their stories never died.<br><b>We wake their books up, so their legacy keeps talking for generations.</b></p></header>
 <p class="hint">TAP A BOOK TO MEET IT</p>
 <section class="shelf"><button class="book" style="--d:0.00s" onclick="document.getElementById('b0').showModal()" aria-label="The Great Gatsby">
 <img src="img/the-great-gatsby.jpg" alt="The Great Gatsby as a talking book character" loading="lazy"><span class="plank"></span><span class="name">The Great Gatsby</span></button><button class="book" style="--d:0.12s" onclick="document.getElementById('b1').showModal()" aria-label="Frankenstein">
@@ -69,12 +72,12 @@ footer{text-align:center;color:#7d7262;font-size:.8rem;margin-top:34px;line-heig
 <dialog id="b0"><form method="dialog"><button class="x" aria-label="Close">✕</button></form>
 <div class="card"><img src="img/the-great-gatsby.jpg" alt="The Great Gatsby"><div class="info">
 <p class="kicker">ITS SECRET</p><h2>The Great Gatsby</h2><p class="by">F. Scott Fitzgerald · 1925</p>
-<p class="line">“The richest man at the party was a broke farm boy.”</p>
+<p class="line">“The richest man at the party was a broke farm boy.”</p><p class="legacy"><span>The author</span>Fitzgerald died at 44 believing he had failed. Today his Gatsby is one of the most read novels in America.</p>
 <a class="gold" href="https://www.amazon.com/dp/0743273567?tag=booksalive06-20" target="_blank" rel="sponsored noopener">Get the book on Amazon</a>
 <p class="aff">Affiliate link. I may earn a small commission at no extra cost to you.</p></div></div></dialog><dialog id="b1"><form method="dialog"><button class="x" aria-label="Close">✕</button></form>
 <div class="card"><img src="img/frankenstein.jpg" alt="Frankenstein"><div class="info">
 <p class="kicker">ITS SECRET</p><h2>Frankenstein</h2><p class="by">Mary Shelley · 1818</p>
-<p class="line">“The monster never had a name. The real one did.”</p>
+<p class="line">“The monster never had a name. The real one did.”</p><p class="legacy"><span>The author</span>Mary Shelley began Frankenstein at 18, on a stormy summer by Lake Geneva. Two centuries later, her creature still walks.</p>
 <a class="gold" href="https://www.amazon.com/dp/0141439475?tag=booksalive06-20" target="_blank" rel="sponsored noopener">Get the book on Amazon</a>
 <p class="aff">Affiliate link. I may earn a small commission at no extra cost to you.</p></div></div></dialog>
 <p class="social"><a href="https://www.youtube.com/@BooksAlive.official" target="_blank" rel="noopener">YouTube</a>

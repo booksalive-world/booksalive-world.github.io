@@ -7,7 +7,8 @@
    "year": 1925,
    "img": "img/the-great-gatsby.jpg",
    "line": "The richest man at the party was a broke farm boy.",
-   "asin": "0743273567"
+   "asin": "0743273567",
+   "author_note": "Fitzgerald died at 44 believing he had failed. Today his Gatsby is one of the most read novels in America."
   },
   {
    "title": "Frankenstein",
@@ -15,7 +16,8 @@
    "year": 1818,
    "img": "img/frankenstein.jpg",
    "line": "The monster never had a name. The real one did.",
-   "asin": "0141439475"
+   "asin": "0141439475",
+   "author_note": "Mary Shelley began Frankenstein at 18, on a stormy summer by Lake Geneva. Two centuries later, her creature still walks."
   }
  ]
 }
