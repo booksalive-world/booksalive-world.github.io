@@ -36,7 +36,7 @@ h1{font-family:"Cinzel Decorative",Georgia,serif;font-size:clamp(2.2rem,7vw,4rem
 .book:hover img,.book:focus-visible img{transform:translateY(-12px) rotate(-1.5deg);box-shadow:0 24px 40px rgba(0,0,0,.7),0 0 34px rgba(224,184,79,.35)}
 .plank{display:block;width:calc(100% + 20px);height:18px;margin-top:-4px;border-radius:2px;
  background:linear-gradient(#7a4a22,#4b2a12 60%,#2c170a);box-shadow:0 10px 18px rgba(0,0,0,.55),inset 0 2px 0 #9b6534}
-.name{font-family:Cinzel,Georgia,serif;font-size:.85rem;color:var(--muted);margin:10px 0 16px;text-align:center}
+.name{font-family:Cinzel,Georgia,serif;font-size:.85rem;color:var(--muted);margin:10px 0 16px;text-align:center}.genre{display:block;margin-top:4px;font-family:Georgia,serif;font-style:italic;font-size:.75rem;letter-spacing:.06em;color:var(--gold);opacity:.85}
 dialog{border:none;padding:0;background:transparent;max-width:min(760px,94vw);color:var(--ink)}
 dialog::backdrop{background:rgba(5,4,8,.78);backdrop-filter:blur(4px)}
 dialog[open]{animation:pop .35s cubic-bezier(.2,.8,.2,1)}@keyframes pop{from{opacity:0;transform:scale(.94)}}
@@ -73,16 +73,16 @@ footer{text-align:center;color:#7d7262;font-size:.8rem;margin-top:34px;line-heig
 <p class="mission">The authors are gone. Their stories never died.<br><b>We wake their books up, so their legacy keeps talking for generations.</b></p></header>
 <p class="hint">TAP A BOOK TO MEET IT</p>
 <section class="shelf"><div class="slot" style="--d:0.00s"><button class="book" onclick="document.getElementById('b0').showModal()" aria-label="The Great Gatsby">
-<img src="img/the-great-gatsby.jpg" alt="The Great Gatsby as a talking book character" loading="lazy"><span class="plank"></span><span class="name">The Great Gatsby</span></button><a class="watch" href="https://youtube.com/shorts/dwX3f5ZGEpA" target="_blank" rel="noopener">▶ Watch it talk</a></div><div class="slot" style="--d:0.12s"><button class="book" onclick="document.getElementById('b1').showModal()" aria-label="Frankenstein">
-<img src="img/frankenstein.jpg" alt="Frankenstein as a talking book character" loading="lazy"><span class="plank"></span><span class="name">Frankenstein</span></button><a class="watch" href="https://youtube.com/shorts/1zJHzB1KcnI" target="_blank" rel="noopener">▶ Watch it talk</a></div></section>
+<img src="img/the-great-gatsby.jpg" alt="The Great Gatsby as a talking book character" loading="lazy"><span class="plank"></span><span class="name">The Great Gatsby<small class="genre">Drama</small></span></button><a class="watch" href="https://youtube.com/shorts/dwX3f5ZGEpA" target="_blank" rel="noopener">▶ Watch it talk</a></div><div class="slot" style="--d:0.12s"><button class="book" onclick="document.getElementById('b1').showModal()" aria-label="Frankenstein">
+<img src="img/frankenstein.jpg" alt="Frankenstein as a talking book character" loading="lazy"><span class="plank"></span><span class="name">Frankenstein<small class="genre">Gothic Horror</small></span></button><a class="watch" href="https://youtube.com/shorts/1zJHzB1KcnI" target="_blank" rel="noopener">▶ Watch it talk</a></div></section>
 <dialog id="b0"><form method="dialog"><button class="x" aria-label="Close">✕</button></form>
 <div class="card"><img src="img/the-great-gatsby.jpg" alt="The Great Gatsby"><div class="info">
-<p class="kicker">ITS SECRET</p><h2>The Great Gatsby</h2><p class="by">F. Scott Fitzgerald · 1925</p>
+<p class="kicker">ITS SECRET</p><h2>The Great Gatsby</h2><p class="by">F. Scott Fitzgerald · 1925 · Drama</p>
 <p class="line">“The richest man at the party was a broke farm boy.”</p><p class="legacy"><span>The author</span>Fitzgerald died at 44 believing he had failed. Today his Gatsby is one of the most read novels in America.</p>
 <a class="gold" href="https://www.amazon.com/dp/0743273567?tag=booksalive06-20" target="_blank" rel="sponsored noopener">📖 Get the book</a><a class="silver" href="https://www.audible.com/pd/B00BWYDMK8" target="_blank" rel="noopener">🎧 Listen to the audiobook</a>
 <p class="aff">Affiliate link. I may earn a small commission at no extra cost to you.</p></div></div></dialog><dialog id="b1"><form method="dialog"><button class="x" aria-label="Close">✕</button></form>
 <div class="card"><img src="img/frankenstein.jpg" alt="Frankenstein"><div class="info">
-<p class="kicker">ITS SECRET</p><h2>Frankenstein</h2><p class="by">Mary Shelley · 1818</p>
+<p class="kicker">ITS SECRET</p><h2>Frankenstein</h2><p class="by">Mary Shelley · 1818 · Gothic Horror</p>
 <p class="line">“The monster never had a name. The real one did.”</p><p class="legacy"><span>The author</span>Mary Shelley began Frankenstein at 18, on a stormy summer by Lake Geneva. Two centuries later, her creature still walks.</p>
 <a class="gold" href="https://www.amazon.com/dp/0141439475?tag=booksalive06-20" target="_blank" rel="sponsored noopener">📖 Get the book</a><a class="silver" href="https://www.audible.com/pd/B00FQRCM9O" target="_blank" rel="noopener">🎧 Listen to the audiobook</a>
 <p class="aff">Affiliate link. I may earn a small commission at no extra cost to you.</p></div></div></dialog>

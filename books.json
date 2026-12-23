@@ -10,7 +10,8 @@
    "asin": "0743273567",
    "author_note": "Fitzgerald died at 44 believing he had failed. Today his Gatsby is one of the most read novels in America.",
    "youtube": "https://youtube.com/shorts/dwX3f5ZGEpA",
-   "audiobook": "https://www.audible.com/pd/B00BWYDMK8"
+   "audiobook": "https://www.audible.com/pd/B00BWYDMK8",
+   "genre": "Drama"
   },
   {
    "title": "Frankenstein",
@@ -21,7 +22,8 @@
    "asin": "0141439475",
    "author_note": "Mary Shelley began Frankenstein at 18, on a stormy summer by Lake Geneva. Two centuries later, her creature still walks.",
    "youtube": "https://youtube.com/shorts/1zJHzB1KcnI",
-   "audiobook": "https://www.audible.com/pd/B00FQRCM9O"
+   "audiobook": "https://www.audible.com/pd/B00FQRCM9O",
+   "genre": "Gothic Horror"
   }
  ]
 }
