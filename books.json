@@ -24,6 +24,18 @@
    "youtube": "https://youtube.com/shorts/1zJHzB1KcnI",
    "audiobook": "https://www.audible.com/pd/B00FQRCM9O",
    "genre": "Gothic Horror"
+  },
+  {
+   "title": "Pride and Prejudice",
+   "author": "Jane Austen",
+   "year": 1813,
+   "img": "img/pride-and-prejudice.jpg",
+   "line": "The greatest love story starts with an insult.",
+   "asin": "0141439513",
+   "author_note": "Jane Austen published her novels without her name on them and died at 41, barely known. Today she is one of the most loved writers in English.",
+   "youtube": "https://youtube.com/shorts/LFn9iaFtI-E",
+   "audiobook": "https://www.audible.com/pd/B016LN23CC",
+   "genre": "Romance"
   }
  ]
 }
