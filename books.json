@@ -36,6 +36,18 @@
    "youtube": "https://youtube.com/shorts/LFn9iaFtI-E",
    "audiobook": "https://www.audible.com/pd/B016LN23CC",
    "genre": "Romance"
+  },
+  {
+   "title": "Meditations",
+   "author": "Marcus Aurelius",
+   "year": 180,
+   "img": "img/meditations.jpg",
+   "line": "The most powerful man on earth wrote a diary he never meant anyone to read.",
+   "asin": "0812968255",
+   "author_note": "Marcus Aurelius ruled the Roman Empire and wrote these notes to himself, often at night in army camps. They were never meant to be published, and they became one of the most read books on how to live.",
+   "youtube": "https://youtube.com/shorts/evmK47hthcM",
+   "audiobook": "https://www.audible.com/pd/0241429668",
+   "genre": "Personal Growth"
   }
  ]
 }
