@@ -48,6 +48,18 @@
    "youtube": "https://youtube.com/shorts/evmK47hthcM",
    "audiobook": "https://www.audible.com/pd/0241429668",
    "genre": "Personal Growth"
+  },
+  {
+   "title": "A Study in Scarlet",
+   "author": "Arthur Conan Doyle",
+   "year": 1887,
+   "img": "img/a-study-in-scarlet.jpg",
+   "line": "The world's greatest detective didn't know the Earth goes around the sun.",
+   "asin": "0140439080",
+   "author_note": "Arthur Conan Doyle was a young doctor waiting for patients when he wrote the first Sherlock Holmes story, and sold it for just 25 pounds. Holmes became the most famous detective who ever lived.",
+   "youtube": "https://youtube.com/shorts/u0jn0yVdsm4",
+   "audiobook": "https://www.audible.com/pd/B002V5H55A",
+   "genre": "Detective"
   }
  ]
 }
