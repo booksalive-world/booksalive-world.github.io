@@ -1,65 +1,101 @@
 {
- "tag": "booksalive06-20",
- "books": [
-  {
-   "title": "The Great Gatsby",
-   "author": "F. Scott Fitzgerald",
-   "year": 1925,
-   "img": "img/the-great-gatsby.jpg",
-   "line": "The richest man at the party was a broke farm boy.",
-   "asin": "0743273567",
-   "author_note": "Fitzgerald died at 44 believing he had failed. Today his Gatsby is one of the most read novels in America.",
-   "youtube": "https://youtube.com/shorts/dwX3f5ZGEpA",
-   "audiobook": "https://www.audible.com/pd/B00BWYDMK8",
-   "genre": "Drama"
-  },
-  {
-   "title": "Frankenstein",
-   "author": "Mary Shelley",
-   "year": 1818,
-   "img": "img/frankenstein.jpg",
-   "line": "The monster never had a name. The real one did.",
-   "asin": "0141439475",
-   "author_note": "Mary Shelley began Frankenstein at 18, on a stormy summer by Lake Geneva. Two centuries later, her creature still walks.",
-   "youtube": "https://youtube.com/shorts/1zJHzB1KcnI",
-   "audiobook": "https://www.audible.com/pd/B00FQRCM9O",
-   "genre": "Gothic Horror"
-  },
-  {
-   "title": "Pride and Prejudice",
-   "author": "Jane Austen",
-   "year": 1813,
-   "img": "img/pride-and-prejudice.jpg",
-   "line": "The greatest love story starts with an insult.",
-   "asin": "0141439513",
-   "author_note": "Jane Austen published her novels without her name on them and died at 41, barely known. Today she is one of the most loved writers in English.",
-   "youtube": "https://youtube.com/shorts/LFn9iaFtI-E",
-   "audiobook": "https://www.audible.com/pd/B016LN23CC",
-   "genre": "Romance"
-  },
-  {
-   "title": "Meditations",
-   "author": "Marcus Aurelius",
-   "year": 180,
-   "img": "img/meditations.jpg",
-   "line": "The most powerful man on earth wrote a diary he never meant anyone to read.",
-   "asin": "0812968255",
-   "author_note": "Marcus Aurelius ruled the Roman Empire and wrote these notes to himself, often at night in army camps. They were never meant to be published, and they became one of the most read books on how to live.",
-   "youtube": "https://youtube.com/shorts/evmK47hthcM",
-   "audiobook": "https://www.audible.com/pd/0241429668",
-   "genre": "Personal Growth"
-  },
-  {
-   "title": "A Study in Scarlet",
-   "author": "Arthur Conan Doyle",
-   "year": 1887,
-   "img": "img/a-study-in-scarlet.jpg",
-   "line": "The world's greatest detective didn't know the Earth goes around the sun.",
-   "asin": "0140439080",
-   "author_note": "Arthur Conan Doyle was a young doctor waiting for patients when he wrote the first Sherlock Holmes story, and sold it for just 25 pounds. Holmes became the most famous detective who ever lived.",
-   "youtube": "https://youtube.com/shorts/u0jn0yVdsm4",
-   "audiobook": "https://www.audible.com/pd/B002V5H55A",
-   "genre": "Detective"
-  }
- ]
+  "tag": "booksalive06-20",
+  "books": [
+    {
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "year": 1925,
+      "img": "img/the-great-gatsby.jpg",
+      "line": "The richest man at the party was a broke farm boy.",
+      "asin": "0743273567",
+      "author_note": "Fitzgerald died at 44 believing he had failed. Today his Gatsby is one of the most read novels in America.",
+      "youtube": "https://youtube.com/shorts/dwX3f5ZGEpA",
+      "audiobook": "https://www.audible.com/pd/B00BWYDMK8",
+      "genre": "Drama"
+    },
+    {
+      "title": "Frankenstein",
+      "author": "Mary Shelley",
+      "year": 1818,
+      "img": "img/frankenstein.jpg",
+      "line": "The monster never had a name. The real one did.",
+      "asin": "0141439475",
+      "author_note": "Mary Shelley began Frankenstein at 18, on a stormy summer by Lake Geneva. Two centuries later, her creature still walks.",
+      "youtube": "https://youtube.com/shorts/1zJHzB1KcnI",
+      "audiobook": "https://www.audible.com/pd/B00FQRCM9O",
+      "genre": "Gothic Horror"
+    },
+    {
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "year": 1813,
+      "img": "img/pride-and-prejudice.jpg",
+      "line": "The greatest love story starts with an insult.",
+      "asin": "0141439513",
+      "author_note": "Jane Austen published her novels without her name on them and died at 41, barely known. Today she is one of the most loved writers in English.",
+      "youtube": "https://youtube.com/shorts/LFn9iaFtI-E",
+      "audiobook": "https://www.audible.com/pd/B016LN23CC",
+      "genre": "Romance"
+    },
+    {
+      "title": "Meditations",
+      "author": "Marcus Aurelius",
+      "year": 180,
+      "img": "img/meditations.jpg",
+      "line": "The most powerful man on earth wrote a diary he never meant anyone to read.",
+      "asin": "0812968255",
+      "author_note": "Marcus Aurelius ruled the Roman Empire and wrote these notes to himself, often at night in army camps. They were never meant to be published, and they became one of the most read books on how to live.",
+      "youtube": "https://youtube.com/shorts/evmK47hthcM",
+      "audiobook": "https://www.audible.com/pd/0241429668",
+      "genre": "Personal Growth"
+    },
+    {
+      "title": "A Study in Scarlet",
+      "author": "Arthur Conan Doyle",
+      "year": 1887,
+      "img": "img/a-study-in-scarlet.jpg",
+      "line": "The world's greatest detective didn't know the Earth goes around the sun.",
+      "asin": "0140439080",
+      "author_note": "Arthur Conan Doyle was a young doctor waiting for patients when he wrote the first Sherlock Holmes story, and sold it for just 25 pounds. Holmes became the most famous detective who ever lived.",
+      "youtube": "https://youtube.com/shorts/u0jn0yVdsm4",
+      "audiobook": "https://www.audible.com/pd/B002V5H55A",
+      "genre": "Detective"
+    },
+    {
+      "title": "Dracula",
+      "author": "Bram Stoker",
+      "year": "1897",
+      "img": "img/dracula.jpg",
+      "line": "Sunlight kills Dracula? Not in his pages.",
+      "asin": "0486411095",
+      "author_note": "Bram Stoker ran a London theatre and wrote Dracula in his spare hours. He died before it became the most famous vampire story ever told.",
+      "youtube": "https://youtube.com/shorts/Qa8bwfHNMS0",
+      "audiobook": "https://www.audible.com/pd/Dracula-Audiobook/B002UZKUAS",
+      "genre": "Gothic Horror"
+    },
+    {
+      "title": "Alice's Adventures in Wonderland",
+      "author": "Lewis Carroll",
+      "year": "1865",
+      "img": "img/alice-in-wonderland.jpg",
+      "line": "There's no Mad Hatter in Alice.",
+      "asin": "0141439769",
+      "author_note": "Lewis Carroll was an Oxford maths lecturer. Alice began as a story he made up for three sisters on a rowing trip in 1862.",
+      "youtube": "https://youtube.com/shorts/6MBSm-TH1g0",
+      "audiobook": "https://www.audible.com/pd/Alices-Adventures-in-Wonderland-Audiobook/B015D78L0U",
+      "genre": "Fantasy"
+    },
+    {
+      "title": "Moby-Dick",
+      "author": "Herman Melville",
+      "year": "1851",
+      "img": "img/moby-dick.jpg",
+      "line": "The famous whale barely shows up in his own book.",
+      "asin": "0142437247",
+      "author_note": "Moby-Dick sold only about 3,000 copies in Melville's lifetime and he died almost forgotten. Today it is called the great American novel.",
+      "youtube": "https://youtube.com/shorts/gijSW50pOhs",
+      "audiobook": "https://www.audible.com/pd/Moby-Dick-Audiobook/B0038GOF7C",
+      "genre": "Adventure"
+    }
+  ]
 }
