@@ -108,6 +108,18 @@
       "youtube": "https://youtube.com/shorts/uAE5NA274OI",
       "audiobook": "https://www.audible.com/pd/The-Prince-Audiobook/B00FDUJBUC",
       "genre": "Personal Growth"
+    },
+    {
+      "title": "Dr Jekyll and Mr Hyde",
+      "author": "Robert Louis Stevenson",
+      "year": "1886",
+      "img": "img/jekyll-and-hyde.jpg",
+      "line": "Mr. Hyde isn't a giant monster. He's small.",
+      "asin": "0486266885",
+      "author_note": "Stevenson is said to have written the first draft in about three days while ill, burned it, and rewritten it from scratch.",
+      "youtube": "https://youtube.com/shorts/bHUwQhD-kPs",
+      "audiobook": "https://www.audible.com/pd/The-Strange-Case-of-Dr-Jekyll-and-Mr-Hyde-Audiobook/B076FF3QGP",
+      "genre": "Gothic Horror"
     }
   ]
 }
