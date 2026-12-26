@@ -96,6 +96,18 @@
       "youtube": "https://youtube.com/shorts/gijSW50pOhs",
       "audiobook": "https://www.audible.com/pd/Moby-Dick-Audiobook/B0038GOF7C",
       "genre": "Adventure"
+    },
+    {
+      "title": "The Prince",
+      "author": "Niccolò Machiavelli",
+      "year": "1532",
+      "img": "img/the-prince.jpg",
+      "line": "'Better feared than loved' is only half of what he wrote.",
+      "asin": "0140449159",
+      "author_note": "Machiavelli wrote The Prince in exile after being jailed and tortured. He hoped it would win him a job back in Florence. It never did.",
+      "youtube": "https://youtube.com/shorts/uAE5NA274OI",
+      "audiobook": "https://www.audible.com/pd/The-Prince-Audiobook/B00FDUJBUC",
+      "genre": "Personal Growth"
     }
   ]
 }
