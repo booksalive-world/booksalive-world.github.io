@@ -120,6 +120,18 @@
       "youtube": "https://youtube.com/shorts/bHUwQhD-kPs",
       "audiobook": "https://www.audible.com/pd/The-Strange-Case-of-Dr-Jekyll-and-Mr-Hyde-Audiobook/B076FF3QGP",
       "genre": "Gothic Horror"
+    },
+    {
+      "title": "Jane Eyre",
+      "author": "Charlotte Brontë",
+      "year": "1847",
+      "img": "img/jane-eyre.jpg",
+      "line": "A plain, poor governess who refuses to be invisible, and a love on her own terms.",
+      "asin": "0141441143",
+      "author_note": "Charlotte Brontë published it as 'Currer Bell', then took the night train to London to prove the Bells were real, separate women.",
+      "youtube": "https://youtube.com/shorts/cZkiAz0grng",
+      "audiobook": "https://www.audible.com/pd/Jane-Eyre-Audiobook/B002V5CWOY",
+      "genre": "Romance"
     }
   ]
 }
