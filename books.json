@@ -144,6 +144,18 @@
       "youtube": "https://youtube.com/shorts/0z7YT2s83H0",
       "audiobook": "https://www.audible.com/pd/Art-of-War-Audiobook/B002V57TYM",
       "genre": "Strategy"
+    },
+    {
+      "title": "Little Women",
+      "author": "Louisa May Alcott",
+      "year": "1868",
+      "img": "img/little-women.jpg",
+      "line": "Four sisters, one stubborn writer, and the ending fans still argue about.",
+      "asin": "0143106651",
+      "author_note": "Louisa May Alcott drew the March sisters from her own family, and refused to give readers the match they begged for.",
+      "youtube": "",
+      "audiobook": "https://www.audible.com/pd/Little-Women-Audiobook/B081B7JM9F",
+      "genre": "Coming-of-Age"
     }
   ]
 }
