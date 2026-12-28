@@ -132,6 +132,18 @@
       "youtube": "https://youtube.com/shorts/cZkiAz0grng",
       "audiobook": "https://www.audible.com/pd/Jane-Eyre-Audiobook/B002V5CWOY",
       "genre": "Romance"
+    },
+    {
+      "title": "The Art of War",
+      "author": "Sun Tzu",
+      "year": "5th century BC",
+      "img": "img/the-art-of-war.jpg",
+      "line": "The greatest war book says the best war is the one you never fight.",
+      "asin": "1599869772",
+      "author_note": "Sun Tzu's thirteen short chapters have been studied by generals, CEOs and athletes for about 2,500 years.",
+      "youtube": "https://youtube.com/shorts/0z7YT2s83H0",
+      "audiobook": "https://www.audible.com/pd/Art-of-War-Audiobook/B002V57TYM",
+      "genre": "Strategy"
     }
   ]
 }
