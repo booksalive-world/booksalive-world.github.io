@@ -168,6 +168,18 @@
       "youtube": "https://youtube.com/shorts/UOXpcvsnenc",
       "audiobook": "https://www.audible.com/pd/The-Count-of-Monte-Cristo-Audiobook/B005GFQ5WQ",
       "genre": "Adventure"
+    },
+    {
+      "title": "The Secret Garden",
+      "author": "Frances Hodgson Burnett",
+      "year": "1911",
+      "img": "img/the-secret-garden.jpg",
+      "line": "A lonely girl, a buried key, a robin, and a garden that brings everyone back to life.",
+      "asin": "0141336536",
+      "author_note": "Frances Hodgson Burnett found her own walled garden in Kent, befriended a robin there, and turned it into one of the best-loved children's books ever.",
+      "youtube": "",
+      "audiobook": "https://www.audible.com/pd/The-Secret-Garden-Audiobook/B07SJH4SXZ",
+      "genre": "Children's Classic"
     }
   ]
 }
