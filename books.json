@@ -156,6 +156,18 @@
       "youtube": "https://youtube.com/shorts/u_FjqVgUz30",
       "audiobook": "https://www.audible.com/pd/Little-Women-Audiobook/B081B7JM9F",
       "genre": "Coming-of-Age"
+    },
+    {
+      "title": "The Count of Monte Cristo",
+      "author": "Alexandre Dumas",
+      "year": "1844",
+      "img": "img/the-count-of-monte-cristo.jpg",
+      "line": "Fourteen years in prison, a hidden treasure, the perfect revenge, and a last lesson nobody expects.",
+      "asin": "0140449264",
+      "author_note": "Alexandre Dumas's father was a general born in Saint-Domingue and held as a prisoner of war; his son wrote the world's greatest comeback story.",
+      "youtube": "https://youtube.com/shorts/UOXpcvsnenc",
+      "audiobook": "https://www.audible.com/pd/The-Count-of-Monte-Cristo-Audiobook/B005GFQ5WQ",
+      "genre": "Adventure"
     }
   ]
 }
