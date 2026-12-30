@@ -192,6 +192,18 @@
       "youtube": "https://youtube.com/shorts/rdwuzaxm3d0",
       "audiobook": "https://www.audible.com/pd/The-Picture-of-Dorian-Gray-Audiobook/B075VF1R27",
       "genre": "Gothic Horror"
+    },
+    {
+      "title": "Wuthering Heights",
+      "author": "Emily Brontë",
+      "year": "1847",
+      "img": "img/wuthering-heights.jpg",
+      "line": "A wild love on the Yorkshire moors that refuses to stay buried.",
+      "asin": "0141439556",
+      "author_note": "Emily Brontë wrote only one novel and died a year later at 30, never knowing millions would fall for Heathcliff.",
+      "youtube": "https://youtube.com/shorts/TSTjeRH8dfI",
+      "audiobook": "https://www.audible.com/pd/Wuthering-Heights-Audiobook/B076PPDCYD",
+      "genre": "Gothic Romance"
     }
   ]
 }
