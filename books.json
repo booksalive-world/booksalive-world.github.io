@@ -180,6 +180,18 @@
       "youtube": "https://youtube.com/shorts/Ned6vY0BduE",
       "audiobook": "https://www.audible.com/pd/The-Secret-Garden-Audiobook/B07SJH4SXZ",
       "genre": "Children's Classic"
+    },
+    {
+      "title": "The Picture of Dorian Gray",
+      "author": "Oscar Wilde",
+      "year": "1890",
+      "img": "img/the-picture-of-dorian-gray.jpg",
+      "line": "A portrait grows old and ugly so a beautiful young man never has to. Until he does.",
+      "asin": "0141439572",
+      "author_note": "In 1895 Oscar Wilde's own novel was read aloud in court against him. The scandal faded; the book never did.",
+      "youtube": "https://youtube.com/shorts/rdwuzaxm3d0",
+      "audiobook": "https://www.audible.com/pd/The-Picture-of-Dorian-Gray-Audiobook/B075VF1R27",
+      "genre": "Gothic Horror"
     }
   ]
 }
