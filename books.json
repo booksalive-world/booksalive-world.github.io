@@ -204,6 +204,18 @@
       "youtube": "https://youtube.com/shorts/TSTjeRH8dfI",
       "audiobook": "https://www.audible.com/pd/Wuthering-Heights-Audiobook/B076PPDCYD",
       "genre": "Gothic Romance"
+    },
+    {
+      "title": "The Metamorphosis",
+      "author": "Franz Kafka",
+      "year": "1915",
+      "img": "img/the-metamorphosis.jpg",
+      "line": "A man wakes up as something no one is allowed to draw.",
+      "asin": "0553213695",
+      "author_note": "Franz Kafka asked his best friend to burn everything he left behind. His friend refused, and saved some of the most famous books of the 20th century.",
+      "youtube": "https://youtube.com/shorts/LtKWzhiVDHA",
+      "audiobook": "https://www.audible.com/pd/The-Metamorphosis-Audiobook/B0G76X3YGD",
+      "genre": "Absurd Fiction"
     }
   ]
 }
