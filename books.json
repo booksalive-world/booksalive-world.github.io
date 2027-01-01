@@ -216,6 +216,18 @@
       "youtube": "https://youtube.com/shorts/LtKWzhiVDHA",
       "audiobook": "https://www.audible.com/pd/The-Metamorphosis-Audiobook/B0G76X3YGD",
       "genre": "Absurd Fiction"
+    },
+    {
+      "title": "The Wonderful Wizard of Oz",
+      "author": "L. Frank Baum",
+      "year": "1900",
+      "img": "img/the-wonderful-wizard-of-oz.jpg",
+      "line": "A girl from Kansas, a pair of silver shoes, and a wizard with a secret.",
+      "asin": "0451530292",
+      "author_note": "L. Frank Baum wrote 14 Oz books because children kept writing to him asking for more.",
+      "youtube": "https://youtube.com/shorts/iKvFCPdWMHs",
+      "audiobook": "https://www.audible.com/pd/The-Wonderful-Wizard-of-Oz-Audiobook/B007BR5KZA",
+      "genre": "Fantasy"
     }
   ]
 }
