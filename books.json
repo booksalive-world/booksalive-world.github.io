@@ -228,6 +228,18 @@
       "youtube": "https://youtube.com/shorts/iKvFCPdWMHs",
       "audiobook": "https://www.audible.com/pd/The-Wonderful-Wizard-of-Oz-Audiobook/B007BR5KZA",
       "genre": "Fantasy"
+    },
+    {
+      "title": "Treasure Island",
+      "author": "Robert Louis Stevenson",
+      "year": "1883",
+      "img": "img/treasure-island.jpg",
+      "line": "A boy, a treasure map and a one-legged pirate you can't help liking.",
+      "asin": "0140437681",
+      "author_note": "Robert Louis Stevenson invented the pirates we all imagine: the treasure map, X marks the spot, the parrot on the shoulder.",
+      "youtube": "https://youtube.com/shorts/STEDH59OWLg",
+      "audiobook": "https://www.audible.com/pd/Treasure-Island-Audiobook/B002V0QN30",
+      "genre": "Adventure"
     }
   ]
 }
