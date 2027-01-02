@@ -252,6 +252,18 @@
       "youtube": "https://youtube.com/shorts/5e75DXaYdcY",
       "audiobook": "https://www.audible.com/pd/Madame-Bovary-Audiobook/B004281ULE",
       "genre": "Romance"
+    },
+    {
+      "title": "The Hound of the Baskervilles",
+      "author": "Arthur Conan Doyle",
+      "year": "1902",
+      "img": "img/the-hound-of-the-baskervilles.jpg",
+      "line": "A family curse, a foggy moor and a giant glowing hound. Holmes has to explain it.",
+      "asin": "0451528018",
+      "author_note": "Arthur Conan Doyle was a doctor who wrote between patients. He killed Sherlock Holmes in 1893 and spent years trying to escape him.",
+      "youtube": "",
+      "audiobook": "https://www.audible.com/pd/The-Hound-of-the-Baskervilles-Audiobook/B0036HXZCO",
+      "genre": "Detective"
     }
   ]
 }
