@@ -240,6 +240,18 @@
       "youtube": "https://youtube.com/shorts/STEDH59OWLg",
       "audiobook": "https://www.audible.com/pd/Treasure-Island-Audiobook/B002V0QN30",
       "genre": "Adventure"
+    },
+    {
+      "title": "Madame Bovary",
+      "author": "Gustave Flaubert",
+      "year": "1857",
+      "img": "img/madame-bovary.jpg",
+      "line": "A dreamer in a small French town who wants a life like the novels she reads.",
+      "asin": "0140449124",
+      "author_note": "Gustave Flaubert spent five years on this book, sometimes a whole day on a single page, hunting for the one right word.",
+      "youtube": "https://youtube.com/shorts/5e75DXaYdcY",
+      "audiobook": "https://www.audible.com/pd/Madame-Bovary-Audiobook/B004281ULE",
+      "genre": "Romance"
     }
   ]
 }
